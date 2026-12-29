@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#fbfaf7"/>
+      <stop offset="100%" stop-color="#efeae0"/>
+    </radialGradient>
+    <linearGradient id="coinGold" x1="200" y1="200" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5dc93"/>
+      <stop offset="40%" stop-color="#d4a138"/>
+      <stop offset="75%" stop-color="#9c6f12"/>
+      <stop offset="100%" stop-color="#eac46c"/>
+    </linearGradient>
+    <linearGradient id="cardDark" x1="160" y1="90" x2="440" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d1c19"/>
+      <stop offset="100%" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <filter id="shadow" x="15%" y="8%" width="70%" height="88%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#292212" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Sealed Luxury Obsidian Blister Card -->
+    <rect x="158" y="88" width="284" height="424" rx="28" fill="url(#cardDark)"/>
+    <rect x="172" y="102" width="256" height="396" rx="20" stroke="#c99a34" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Octagonal inner accent frame -->
+    <path d="M210 130 H390 L405 145 V455 L390 470 H210 L195 455 V145 Z" stroke="#e5c168" stroke-width="1" stroke-opacity="0.35" fill="none"/>
+    <!-- Protective Clear Window -->
+    <circle cx="300" cy="270" r="96" fill="#23221d" stroke="#d4a138" stroke-width="3" stroke-opacity="0.8"/>
+    <!-- Parsian Gold Coin inside Blister -->
+    <circle cx="300" cy="270" r="76" fill="url(#coinGold)"/>
+    <circle cx="300" cy="270" r="66" stroke="#855b0d" stroke-width="1.5" stroke-dasharray="4 4" fill="none" stroke-opacity="0.6"/>
+    <!-- Geometric Emblem (No invented text) -->
+    <polygon points="300,218 345,270 300,322 255,270" stroke="#fbf3d5" stroke-width="2.5" fill="none" stroke-opacity="0.85"/>
+    <circle cx="300" cy="270" r="14" stroke="#fbf3d5" stroke-width="2" fill="none" stroke-opacity="0.9"/>
+    <!-- Decorative Seal Bars -->
+    <rect x="236" y="400" width="128" height="3" rx="1.5" fill="#d4a138" fill-opacity="0.8"/>
+    <rect x="262" y="416" width="76" height="2" rx="1" fill="#e5c168" fill-opacity="0.45"/>
+    <rect x="248" y="446" width="104" height="10" rx="5" fill="#2a2923" stroke="#d4a138" stroke-width="1" stroke-opacity="0.4"/>
+  </g>
+</svg>

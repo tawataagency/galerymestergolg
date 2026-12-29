@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#fbfaf7"/>
+      <stop offset="100%" stop-color="#efeae0"/>
+    </radialGradient>
+    <linearGradient id="goldSignet" x1="180" y1="140" x2="420" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5dc93"/>
+      <stop offset="35%" stop-color="#d4a138"/>
+      <stop offset="70%" stop-color="#946810"/>
+      <stop offset="100%" stop-color="#ebc56c"/>
+    </linearGradient>
+    <filter id="shadow" x="15%" y="12%" width="70%" height="80%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#5c4618" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Heavy Signet Band -->
+    <ellipse cx="300" cy="340" rx="118" ry="118" stroke="url(#goldSignet)" stroke-width="50" fill="none"/>
+    <!-- Inner Shadow Rim -->
+    <ellipse cx="300" cy="340" rx="92" ry="92" stroke="#6e4b0a" stroke-width="4" stroke-opacity="0.35" fill="none"/>
+    <!-- Broad Flat Top Signet Face -->
+    <path d="M210 218 L244 176 H356 L390 218 L368 258 H232 Z" fill="url(#goldSignet)" stroke="#855a0c" stroke-width="2"/>
+    <path d="M248 188 H352 L374 217 L358 244 H242 L226 217 Z" fill="#181715"/>
+    <path d="M262 198 H338 L352 217 L342 234 H258 L248 217 Z" stroke="#e5c168" stroke-width="1.5" stroke-opacity="0.7" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#fbfaf7"/>
+      <stop offset="100%" stop-color="#efeae0"/>
+    </radialGradient>
+    <linearGradient id="goldSet" x1="150" y1="120" x2="450" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6e09c"/>
+      <stop offset="40%" stop-color="#d4a138"/>
+      <stop offset="75%" stop-color="#9e7114"/>
+      <stop offset="100%" stop-color="#ebc56c"/>
+    </linearGradient>
+    <filter id="shadow" x="12%" y="12%" width="76%" height="80%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#5c4618" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Velvet Tray Base -->
+    <rect x="118" y="118" width="364" height="364" rx="34" fill="#181715" stroke="#c99a34" stroke-width="2.5" stroke-opacity="0.6"/>
+    <!-- Necklace Arc -->
+    <path d="M210 175 C210 285, 260 325, 300 330 C340 325, 390 285, 390 175" stroke="url(#goldSet)" stroke-width="6" stroke-linecap="round"/>
+    <!-- Center Teardrop Pendant -->
+    <path d="M300 322 C318 355, 326 374, 300 398 C274 374, 282 355, 300 322 Z" fill="url(#goldSet)"/>
+    <path d="M300 342 C308 359, 312 370, 300 382 C288 370, 292 359, 300 342 Z" fill="#fef5d9" fill-opacity="0.65"/>
+    <!-- Matching Left Earring -->
+    <path d="M196 368 C210 392, 214 406, 196 424 C178 406, 182 392, 196 368 Z" fill="url(#goldSet)"/>
+    <circle cx="196" cy="360" r="5" fill="#f3d88b"/>
+    <!-- Matching Right Earring -->
+    <path d="M404 368 C418 392, 422 406, 404 424 C386 406, 390 392, 404 368 Z" fill="url(#goldSet)"/>
+    <circle cx="404" cy="360" r="5" fill="#f3d88b"/>
+  </g>
+</svg>

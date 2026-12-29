@@ -1,0 +1,8 @@
+{
+  "name": "گالری طلای مسترگلد",
+  "description": "پیش‌نمایش فروشگاه اینترنتی گالری طلای مسترگلد— فروش طلا و زیورآلات طلا با تمرکز بر طلاهای سنگین",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
